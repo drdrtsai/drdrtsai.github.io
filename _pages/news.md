@@ -18,6 +18,33 @@ nav_order: 6
 
 <ul class="news-list">
 
+
+
+  <li>
+    <div class="news-title">Flagged vocabulary and delays in NIH grant continuations</div>
+    <div class="news-date">December 11, 2026</div>
+    <p>New publication in <em>JAMA Heath Forum</em> led by Mathew Kiang</p>
+    <div class="links">
+      <a href="https://jamanetwork.com/journals/jama-health-forum/fullarticle/2857546" class="btn btn-sm z-depth-0" role="button">Publication</a> <a href="https://jamanetwork.com/journals/jama-health-forum/fullarticle/2857545" class="btn btn-sm z-depth-0" role="button">Commentary</a>
+    </div>
+    <p><a href="https://www.nature.com/articles/d41586-026-04062-3">News coverage</a>: "Surge in delayed grant renewals at NIH linked to political screening" (Kozlov, Nature, December 11, 2026</p>
+    <p><a href="https://www.nytimes.com/2026/12/11/science/nih-funding-grants-delays.html">News coverage</a>: "Study shows NIH delayed grants using words like 'racism' or 'gender'" (Mueller, New York Times, December 12, 2026)</p>
+  </li>
+
+
+  <li>
+    <div class="news-title"><em>Autism</em> editor-in-chief ‘deeply disappointed and apologetic’ over vaccination schedule paper</div>
+    <div class="news-date">December 11, 2026</div>
+    <p>Alex interviewed in <em>The Transmitter</em> by Calli McMurray about controversial study published in <em>Autism</em></p>
+    <div class="links">
+      <a href="https://www.thetransmitter.org/publishing/autism-editor-in-chief-deeply-disappointed-and-apologetic-over-vaccination-schedule-paper/" class="btn btn-sm z-depth-0" role="button">News article</a>
+    </div>
+
+  </li>
+
+
+
+
   <li>
     <div class="news-title">An analysis of 20 years of retracted articles in psychiatry</div>
     <div class="news-date">November 3, 2026</div>
