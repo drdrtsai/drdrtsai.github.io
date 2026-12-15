@@ -21,6 +21,8 @@ nav_order: 2
   .publications .preprint { font-size: 0.9rem; margin-top: 0.3rem; }
 </style>
 
+<p><em>* Selected from more than 400 publications total</em></p>
+
 <p class="pub-nav">
   <a href="#stigma">Stigma and discrimination</a><span class="sep">|</span>
   <a href="#syndemics">Syndemics</a><span class="sep">|</span>
