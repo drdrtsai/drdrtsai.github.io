@@ -19,6 +19,17 @@ nav_order: 6
 <ul class="news-list">
 
 
+  <li>
+    <div class="news-title">Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a)</div>
+    <div class="news-date">December 15, 2026</div>
+    <p>New preprint in <em>medRxiv</em></p>
+    <div class="links">
+      <a href="https://www.medrxiv.org/content/10.64898/2026.12.14.26370369v2" class="btn btn-sm z-depth-0" role="button">Preprint</a> 
+    </div>
+  </li>
+
+
+
 
   <li>
     <div class="news-title">Flagged vocabulary and delays in NIH grant continuations</div>
@@ -98,8 +109,18 @@ nav_order: 6
       <a href="https://www.npr.org/2026/09/30/nx-s1-5962843/hhs-study-gender-ideology-flaws-missing-context" class="btn btn-sm z-depth-0" role="button">News article</a>
       <a href="http://archive.today/6cGLE" class="btn btn-sm z-depth-0" role="button">Archived link</a>
     </div>
-    <p><a href="https://osf.io/preprints/socarxiv/fawcq_v1">Preprint</a>: "The alchemy linking 'gender ideology,' left-wing authoritarianism, and political violence: Comment on Fedida et al." (Tsai, SocArXiv, August 29, 2026)</p>
   </li>
+
+
+  <li>
+    <div class="news-title">The alchemy linking 'gender ideology,' left-wing authoritarianism, and political violence: Comment on Fedida et al."</div>
+    <div class="news-date">August 29, 2026</div>
+    <p>New preprint in <em>SocArXiv</em></p>
+    <div class="links">
+      <a href="https://osf.io/preprints/socarxiv/fawcq_v1" class="btn btn-sm z-depth-0" role="button">Preprint</a> 
+    </div>
+  </li>
+
 
   <li>
     <div class="news-title">Network analysis of Korean happiness: a comparative study by sex, generation and income level</div>
