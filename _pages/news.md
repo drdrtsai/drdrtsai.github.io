@@ -18,6 +18,17 @@ nav_order: 6
 
 <ul class="news-list">
 
+  <li>
+    <div class="news-title">Journal pulls paper on vaccination schedules and autism</div>
+    <div class="news-date">December 23, 2026</div>
+    <p>Alex interviewed in <em>The Transmitter</em> by Joe Rojas-Burke about controversial study published in <em>Autism</em></p>
+    <div class="links">
+      <a href="https://www.thetransmitter.org/publishing/journal-pulls-paper-on-vaccination-schedules-and-autism/" class="btn btn-sm z-depth-0" role="button">News article</a> <a href="http://archive.today/hN5iA" class="btn btn-sm z-depth-0" role="button">Archived</a>
+    </div>
+
+  </li>
+
+
 
   <li>
     <div class="news-title">Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a)</div>
@@ -38,9 +49,12 @@ nav_order: 6
     <div class="links">
       <a href="https://jamanetwork.com/journals/jama-health-forum/fullarticle/2857546" class="btn btn-sm z-depth-0" role="button">Publication</a> <a href="https://jamanetwork.com/journals/jama-health-forum/fullarticle/2857545" class="btn btn-sm z-depth-0" role="button">Commentary</a>
     </div>
-    <p><a href="https://www.nature.com/articles/d41586-026-04062-3">News coverage</a>: "Surge in delayed grant renewals at NIH linked to political screening" (Kozlov, Nature, December 11, 2026</p>
-    <p><a href="https://www.nytimes.com/2026/12/11/science/nih-funding-grants-delays.html">News coverage</a>: "Study shows NIH delayed grants using words like 'racism' or 'gender'" (Mueller, New York Times, December 12, 2026)</p>
+    <p><a href="https://www.nature.com/articles/d41586-026-04062-3">News coverage</a>: "Surge in delayed grant renewals at NIH linked to political screening" (Kozlov, <em>Nature</em>, December 11, 2026)</p>
+    <p><a href="https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124254">News coverage</a>: "Study: NIH slowed funding of grant renewals containing 'flagged' words" (Frieden, <em>MedPage Today</em>, December 11, 2026) (<a href="http://archive.today/crhmi">Archived</a>)</p>
+    <p><a href="https://www.nytimes.com/2026/12/11/science/nih-funding-grants-delays.html">News coverage</a>: "Study shows NIH delayed grants using words like 'racism' or 'gender'" (Mueller, <em>New York Times</em>, December 12, 2026) (<a href="http://archive.today/pLc1V">Archived</a>)</p>
   </li>
+
+
 
 
   <li>
@@ -48,7 +62,7 @@ nav_order: 6
     <div class="news-date">December 11, 2026</div>
     <p>Alex interviewed in <em>The Transmitter</em> by Calli McMurray about controversial study published in <em>Autism</em></p>
     <div class="links">
-      <a href="https://www.thetransmitter.org/publishing/autism-editor-in-chief-deeply-disappointed-and-apologetic-over-vaccination-schedule-paper/" class="btn btn-sm z-depth-0" role="button">News article</a>
+      <a href="https://www.thetransmitter.org/publishing/autism-editor-in-chief-deeply-disappointed-and-apologetic-over-vaccination-schedule-paper/" class="btn btn-sm z-depth-0" role="button">News article</a> <a href="http://archive.today/CRApd" class="btn btn-sm z-depth-0" role="button">Archived</a>
     </div>
 
   </li>
@@ -64,7 +78,7 @@ nav_order: 6
       <a href="https://pubmed.ncbi.nlm.nih.gov/42972850/" class="btn btn-sm z-depth-0" role="button">Publication</a>
     </div>
     <p><a href="https://pubmed.ncbi.nlm.nih.gov/38356355/">Related reading</a>: "Protecting and promoting editorial independence" (Bhui et al. Br J Psychiatry. 2025;226:4-6)</p>
-    <p><a href="https://osf.io/preprints/psyarxiv/eau6r_v1">Preprint version</a>: "Editorial independence is dead, long live editorial independence: principles, compliance, and recommendations" (Bhui et al., PsyArXiv, February 15, 2024)</p>
+    <p><a href="https://osf.io/preprints/psyarxiv/eau6r_v1">Preprint version</a>: "Editorial independence is dead, long live editorial independence: principles, compliance, and recommendations" (Bhui et al., <em>PsyArXiv</em>, February 15, 2024)</p>
     <p><a href="https://www.bmj.com/company/medical-journals-refusal-to-retract-widely-criticised-paper-used-to-restrict-abortion-in-us-sparks-independence-row/">Even more reading</a>: "Journal’s refusal to retract paper used to restrict abortion in US sparks independence row" (Davies M. BMJ 2023;382:1576)</p>
   </li>
 
@@ -97,7 +111,7 @@ nav_order: 6
     <div class="news-date">October 19, 2026</div>
     <p>Alex interviewed in <em>Science</em> reporting by Julia Vaz about new DOJ NOFO for research on gender dysphoria and violent crime</p>
     <div class="links">
-      <a href="https://www.science.org/content/article/department-justice-fund-studies-gender-dysphoria-and-violent-behavior" class="btn btn-sm z-depth-0" role="button">News article</a>
+      <a href="https://www.science.org/content/article/department-justice-fund-studies-gender-dysphoria-and-violent-behavior" class="btn btn-sm z-depth-0" role="button">News article</a> 
     </div>
   </li>
 
@@ -107,7 +121,7 @@ nav_order: 6
     <p>Alex's preprint critiquing HHS report by Fedida et al. cited in NPR reporting by Lisa Hagen</p>
     <div class="links">
       <a href="https://www.npr.org/2026/09/30/nx-s1-5962843/hhs-study-gender-ideology-flaws-missing-context" class="btn btn-sm z-depth-0" role="button">News article</a>
-      <a href="http://archive.today/6cGLE" class="btn btn-sm z-depth-0" role="button">Archived link</a>
+      <a href="http://archive.today/6cGLE" class="btn btn-sm z-depth-0" role="button">Archived</a>
     </div>
   </li>
 
